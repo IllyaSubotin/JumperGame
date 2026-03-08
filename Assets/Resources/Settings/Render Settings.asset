@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b89e6c2abbff17f4191f09c7e4904207, type: 3}
+  m_Name: Render Settings
+  m_EditorClassIdentifier: 
+  ambientSkyboxAmount: 0
+  fog: 0
+  fogStartDistance: 0
+  fogEndDistance: 300
+  fogMode: 3
+  fogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  fogDensity: 0.01
+  ambientMode: 0
+  ambientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
+  ambientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
+  ambientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
+  ambientIntensity: 0.3
+  ambientLight: {r: 0.212, g: 0.227, b: 0.259, a: 1}
+  subtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
+  skybox: {fileID: 2100000, guid: 53a6e3ec6c8b7784398e04942bbf68f8, type: 2}
+  sun: {fileID: 0}
+  ambientProbe:
+    sh[ 0]: 0.033715945
+    sh[ 1]: 0.0088365115
+    sh[ 2]: 0
+    sh[ 3]: 6.899386e-12
+    sh[ 4]: -1.7792472e-11
+    sh[ 5]: -3.4104553e-10
+    sh[ 6]: 0.00034156992
+    sh[ 7]: 5.8216496e-12
+    sh[ 8]: 0.0010247281
+    sh[ 9]: 0.04162405
+    sh[10]: 0.0031264615
+    sh[11]: 0
+    sh[12]: 3.4800475e-11
+    sh[13]: -1.5572947e-11
+    sh[14]: -1.3641821e-10
+    sh[15]: 0.00013140347
+    sh[16]: -3.8568528e-12
+    sh[17]: 0.00039418874
+    sh[18]: 0.022002244
+    sh[19]: 0.014632088
+    sh[20]: 0
+    sh[21]: -3.0266126e-12
+    sh[22]: -4.811971e-12
+    sh[23]: 1.3641821e-10
+    sh[24]: 0.0004062264
+    sh[25]: -4.5659383e-12
+    sh[26]: 0.0012186861
+  customReflection: {fileID: 0}
+  reflectionIntensity: 1
+  reflectionBounces: 1
+  defaultReflectionMode: 0
+  defaultReflectionResolution: 128
+  haloStrength: 0.5
+  flareStrength: 1
+  flareFadeSpeed: 3
